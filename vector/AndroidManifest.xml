@@ -1,0 +1,4 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="cc.evan.hclab" android:versionCode="20001" android:versionName="2.0.0-beta1">
+ <uses-sdk android:minSdkVersion="37" android:targetSdkVersion="37" />
+ <application android:label="HyperCar Group Fix (Pixel beta)" android:allowBackup="false" android:debuggable="false" android:hasCode="true"/>
+</manifest>
